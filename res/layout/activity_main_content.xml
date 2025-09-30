@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainContent">
+
+    <Button
+        android:id="@+id/btnStandard"
+        android:layout_width="203dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="15dp"
+        android:text="СТАНДАРТНЫЙ SNACKBAR" />
+
+    <Button
+        android:id="@+id/btnWithAction"
+        android:layout_width="203dp"
+        android:layout_height="55dp"
+        android:layout_below="@id/btnStandard"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="85dp"
+        android:text="SNACKBAR С КНОПКОЙ" />
+
+    <Button
+        android:id="@+id/btnCustom"
+        android:layout_width="203dp"
+        android:layout_height="55dp"
+        android:layout_below="@id/btnWithAction"
+        android:layout_marginStart="80dp"
+        android:layout_marginTop="155dp"
+        android:text="НЕСТАНДАРТНЫЙ SNACKBAR" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

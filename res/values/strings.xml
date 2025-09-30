@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Snackbar_KetovPR-31</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="btn1_text">SnackBar простой</string>
+    <string name="btn2_text">SnackBar с кнопкой</string>
+    <string name="btn3_text">SnackBar кастомный</string>
+    <string name="snackbar_message">Привет, Android!</string>
+
+
+</resources>
